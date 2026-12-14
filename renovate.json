@@ -8,39 +8,27 @@
     ],
     "packageRules": [
         {
-            "matchUpdateTypes": [
-                "minor",
-                "patch",
-                "pin",
-                "digest"
-            ],
+            "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
             "automerge": true
         },
         {
-            "matchDepTypes": [
-                "dependencies",
-                "devDependencies"
-            ],
+            "matchDepTypes": ["dependencies", "devDependencies"],
             "automerge": true
         }
     ],
-    "baseBranches": ["develop"],
-    "dependencyDashboard": true,
+    "baseBranchPatterns": ["develop"],
+    "dependencyDashboard": {
+        "enabled": true
+    },
     "automerge": true,
     "automergeType": "pr",
     "prCreation": "immediate",
     "rebaseWhen": "auto",
     "platformAutomerge": true,
-    "assignees": [
-        "andrea-acampora"
-    ],
-    "reviewers": [
-        "andrea-acampora"
-    ],
-    "includeForks": true,
-    "labels": [
-        "dependencies"
-    ],
+    "assignees": ["andrea-acampora"],
+    "reviewers": ["andrea-acampora"],
+    "forkProcessing": "enabled",
+    "labels": ["dependencies"],
     "git-submodules": {
         "enabled": true
     },
